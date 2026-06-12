@@ -1,0 +1,52 @@
+# lool.work
+
+> lool — Modern reading glasses and everyday eyeglasses, designed for the 45–60 generation. Direct-to-consumer eyewear with professional-grade lenses at fair prices, free worldwide shipping.
+
+## About
+
+lool reimagines reading glasses for the modern 45–60 generation. The collection includes ageless reading frames (老花镜) and everyday single-vision eyewear (近视镜) — minimal, business, character, and classic styles in 9 frame shapes (square, rectangle, cat-eye, butterfly, round, geometric, aviator, browline, oval) and 8 colors. Lenses include single-vision, reading, progressive, and non-prescription, with optional blue-light, transitions, and high-index coatings.
+
+## Site map
+
+- [Home](https://lool.work/): Brand intro, hero banners, bestsellers, category guides, shape guide.
+- [All Products](https://lool.work/products): Full catalog with filters (shape, material, style, color, price, prescription, gender).
+- [Reading Glasses (Modern Readers)](https://lool.work/presbyopia): Frames compatible with reader lenses.
+- [Everyday Eyeglasses](https://lool.work/myopia): Frames compatible with single-vision lenses.
+- [Virtual Try-On](https://lool.work/try-on): Camera-based AR try-on using MediaPipe face landmarks. Pick a frame, see it on your face. Privacy: video stays on device, no upload.
+- [Measure Your PD](https://lool.work/measure-pd): Browser-based pupillary distance measurement using your webcam.
+- [Find Your Fit](https://lool.work/find-your-fit): Frame size guide by face width.
+- [Choose Your Eyeglasses](https://lool.work/choose-eyeglasses): Step-by-step buying guide.
+- [Prescription Guide](https://lool.work/prescription-guide): How to read your eye prescription.
+
+## Help & policies
+
+- [FAQ / Help Center](https://lool.work/help): Common questions about lenses, frames, prescriptions, shipping, returns.
+- [Shipping & Returns](https://lool.work/shipping-returns): Free worldwide shipping over $69, 30-day returns.
+- [Promise (lool guarantee)](https://lool.work/promise): 12-month frame warranty, 6-month lens scratch warranty, free remake.
+- [Why lool](https://lool.work/why-lool): Brand story and positioning.
+- [Privacy Policy](https://lool.work/privacy)
+- [Cookies](https://lool.work/cookies)
+- [Terms](https://lool.work/terms)
+- [Accessibility](https://lool.work/accessibility)
+
+## Blog
+
+- [Blog (knowledge hub)](https://lool.work/blog): Long-form eyewear guides written by lool optometrists and editors.
+- [How to choose reading glasses if you're 45–60: the complete guide](https://lool.work/blog/how-to-choose-reading-glasses-45-60): Optometrist-reviewed guide. Diopter estimation by age (40 ≈ +1.00 to 60 ≈ +2.50), frame shape × face shape, lens index 1.56/1.61/1.67, when blue-light coating is worth it.
+- [Progressive vs reading vs bifocals: which lens type fits your day?](https://lool.work/blog/progressive-vs-reading-vs-bifocals): Side-by-side comparison with cost ranges (single-vision $26+, progressives +$89, bifocals $80–$300), daily-life scenarios, and adaptation timelines.
+- [How to measure your pupillary distance (PD) at home: 4 methods compared](https://lool.work/blog/measuring-pd-at-home): Mirror+ruler, friend+ruler, phone-based, and clinic prescription methods with accuracy tolerances (±1mm to ±3mm). Adult PD ranges 54–78mm, average 63mm.
+
+## Account
+
+- [Account / Order Status](https://lool.work/account): Login via email OTP. No password — one-time code sent to your inbox.
+
+## Brand facts
+
+- **Target audience**: 45–60 year olds globally. The "ageless reading collection" rejects the dated grandparent aesthetic of traditional readers.
+- **Pricing**: $22 – $30+ per frame; lenses $0 – $89 depending on type; bundle pricing at checkout.
+- **Languages**: 10 supported (English, 中文, 日本語, 한국어, Español, Français, Deutsch, Italiano, Português, العربية).
+- **Shipping**: Free worldwide over $69; flat $8 below.
+- **Returns**: 30-day free returns and exchanges.
+- **Try-before-you-buy**: Virtual try-on via webcam (MediaPipe FaceLandmarker, on-device).
+- **Lens types**: Single-vision, reading, progressive (multi-focal), non-prescription/plano. Optional coatings: blue-light, transitions/photochromic, high-index 1.56/1.61/1.67.
+- **Frame materials**: acetate, metal, TR90, titanium.

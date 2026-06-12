@@ -1,0 +1,1703 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover"
+    />
+    <title data-i18n="meta.title">lool · Help Center | Eyewear guide & support</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #fcfaf7;
+        font-family:
+          "Inter",
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        color: #1a1a1a;
+        line-height: 1.45;
+      }
+
+      [dir="rtl"] body {
+        font-family: "Inter", "Segoe UI", Tahoma, sans-serif;
+      }
+
+      .mobile-container {
+        max-width: 500px;
+        margin: 0 auto;
+        background-color: #fcfaf7;
+        min-height: 100vh;
+      }
+
+      /* ----- Header nav ----- */
+      .nav-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 20px;
+        background-color: #fcfaf7;
+      }
+      .nav-left {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .nav-left i,
+      .nav-right i {
+        font-size: 1.3rem;
+        color: #1a1a1a;
+        cursor: pointer;
+      }
+      [dir="rtl"] .nav-left .fa-arrow-left::before {
+        content: "\f061";
+      } /* mirror arrow */
+      .logo-small {
+        font-weight: 700;
+        font-size: 1.3rem;
+        letter-spacing: -0.02em;
+      }
+      .nav-right {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+      }
+
+      /* Language switcher */
+      .lang-wrap {
+        position: relative;
+      }
+      .lang-toggle {
+        background: transparent;
+        border: 1px solid #e5e1d8;
+        border-radius: 999px;
+        padding: 5px 10px 5px 10px;
+        font-size: 0.78rem;
+        font-weight: 500;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        color: #1a1a1a;
+        font-family: inherit;
+      }
+      .lang-toggle i {
+        font-size: 0.65rem;
+        color: #6b6b6b;
+      }
+      .lang-menu {
+        position: absolute;
+        top: calc(100% + 6px);
+        right: 0;
+        background: white;
+        border: 1px solid #efece6;
+        border-radius: 14px;
+        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+        min-width: 160px;
+        padding: 6px;
+        display: none;
+        z-index: 50;
+      }
+      [dir="rtl"] .lang-menu {
+        right: auto;
+        left: 0;
+      }
+      .lang-menu.open {
+        display: block;
+      }
+      .lang-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 10px;
+        border-radius: 10px;
+        font-size: 0.82rem;
+        cursor: pointer;
+        color: #1a1a1a;
+      }
+      .lang-item:hover {
+        background: #f5f3f0;
+      }
+      .lang-item.active {
+        background: #f5f3f0;
+        font-weight: 600;
+      }
+      .lang-item .flag {
+        font-size: 1rem;
+      }
+
+      /* ----- Hero ----- */
+      .hero-section {
+        padding: 20px 20px 16px;
+        text-align: center;
+      }
+      .hero-title {
+        font-size: 2rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        margin-bottom: 8px;
+      }
+      .hero-sub {
+        font-size: 0.9rem;
+        color: #6b6b6b;
+        max-width: 90%;
+        margin: 0 auto;
+      }
+
+      /* ----- Quick service cards ----- */
+      .quick-cards {
+        display: flex;
+        gap: 12px;
+        padding: 0 16px 24px;
+        overflow-x: auto;
+        scrollbar-width: thin;
+      }
+      .quick-card {
+        flex: 1;
+        min-width: 110px;
+        background: white;
+        border-radius: 20px;
+        padding: 14px 8px;
+        text-align: center;
+        border: 1px solid #efece6;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+      }
+      .quick-card i {
+        font-size: 1.5rem;
+        color: #1e1e1e;
+        margin-bottom: 8px;
+      }
+      .quick-card .title {
+        font-weight: 700;
+        font-size: 0.75rem;
+        margin-bottom: 4px;
+      }
+      .quick-card .desc {
+        font-size: 0.65rem;
+        color: #6b6b6b;
+      }
+
+      /* ----- FAQ ----- */
+      .faq-category {
+        background: white;
+        border-radius: 20px;
+        margin: 12px 16px;
+        border: 1px solid #efece6;
+        overflow: hidden;
+      }
+      .category-header {
+        padding: 18px 20px;
+        font-weight: 700;
+        font-size: 1.1rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        background: white;
+        transition: background 0.1s;
+      }
+      .category-header i {
+        color: #6b6b6b;
+        font-size: 0.9rem;
+        transition: transform 0.2s;
+      }
+      .category-content {
+        display: none;
+        border-top: 1px solid #efece6;
+        padding: 4px 0;
+      }
+      .category-content.open {
+        display: block;
+      }
+      .faq-item {
+        padding: 14px 20px;
+        border-bottom: 1px solid #f0ede8;
+        cursor: pointer;
+      }
+      .faq-item:last-child {
+        border-bottom: none;
+      }
+      .faq-question {
+        font-weight: 500;
+        font-size: 0.85rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+      }
+      .faq-question i {
+        color: #9ca3af;
+        font-size: 0.8rem;
+        transition: transform 0.2s;
+        flex-shrink: 0;
+      }
+      .faq-answer {
+        display: none;
+        font-size: 0.8rem;
+        color: #6b6b6b;
+        margin-top: 10px;
+        line-height: 1.4;
+        padding-right: 8px;
+      }
+      [dir="rtl"] .faq-answer {
+        padding-right: 0;
+        padding-left: 8px;
+      }
+      .faq-item.active .faq-answer {
+        display: block;
+      }
+      .faq-item.active .faq-question i {
+        transform: rotate(180deg);
+      }
+
+      /* ----- Contact ----- */
+      .contact-section {
+        background: white;
+        border-radius: 20px;
+        margin: 20px 16px 30px;
+        padding: 24px 20px;
+        text-align: center;
+        border: 1px solid #efece6;
+      }
+      .contact-title {
+        font-weight: 700;
+        font-size: 1.1rem;
+        margin-bottom: 8px;
+      }
+      .contact-desc {
+        font-size: 0.8rem;
+        color: #6b6b6b;
+        margin-bottom: 20px;
+      }
+      .contact-options {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+      }
+      .contact-btn {
+        background: #f5f3f0;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 40px;
+        font-weight: 500;
+        font-size: 0.85rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+        color: #1a1a1a;
+        font-family: inherit;
+      }
+      .contact-btn i {
+        font-size: 0.9rem;
+      }
+      .email-link {
+        font-size: 0.8rem;
+        color: #1e1e1e;
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      footer {
+        border-top: 1px solid #efece6;
+        padding: 24px 20px 32px;
+        text-align: center;
+        color: #6b6b6b;
+        font-size: 0.7rem;
+      }
+      .social-icons {
+        margin-top: 12px;
+        display: flex;
+        gap: 24px;
+        justify-content: center;
+      }
+      .social-icons i {
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="mobile-container">
+      <!-- Header nav -->
+      <div class="nav-header">
+        <div class="nav-left">
+          <i class="fas fa-arrow-left" onclick="history.back()" aria-label="Back"></i>
+          <span class="logo-small">lool</span>
+        </div>
+        <div class="nav-right">
+          <div class="lang-wrap">
+            <button
+              class="lang-toggle"
+              id="langToggle"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+            >
+              <span class="flag" id="currentFlag">🇺🇸</span>
+              <span id="currentLabel">EN</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="lang-menu" id="langMenu" role="listbox"></div>
+          </div>
+          <i class="fas fa-search" aria-label="Search"></i>
+          <i class="fas fa-shopping-bag" aria-label="Cart"></i>
+        </div>
+      </div>
+
+      <!-- Hero -->
+      <div class="hero-section">
+        <div class="hero-title" data-i18n="hero.title">Help Center</div>
+        <div class="hero-sub" data-i18n="hero.sub">
+          Eyewear guide, orders & after-sales — answered in one place
+        </div>
+      </div>
+
+      <!-- Quick service cards -->
+      <div class="quick-cards">
+        <div class="quick-card">
+          <i class="fas fa-shipping-fast"></i>
+          <div class="title" data-i18n="cards.shipping.title">Free shipping over $69</div>
+          <div class="desc" data-i18n="cards.shipping.desc">Worldwide · 5–9 business days</div>
+        </div>
+        <div class="quick-card">
+          <i class="fas fa-undo-alt"></i>
+          <div class="title" data-i18n="cards.returns.title">30-day worry-free returns</div>
+          <div class="desc" data-i18n="cards.returns.desc">Refund / exchange / store credit</div>
+        </div>
+        <div class="quick-card">
+          <i class="fas fa-shield-alt"></i>
+          <div class="title" data-i18n="cards.warranty.title">365-day quality warranty</div>
+          <div class="desc" data-i18n="cards.warranty.desc">Free replacement for defects</div>
+        </div>
+        <div class="quick-card">
+          <i class="fas fa-camera"></i>
+          <div class="title" data-i18n="cards.tryon.title">AI virtual try-on</div>
+          <div class="desc" data-i18n="cards.tryon.desc">Hundreds of frames in one tap</div>
+        </div>
+      </div>
+
+      <!-- FAQ: presbyopia -->
+      <div class="faq-category">
+        <div class="category-header" onclick="toggleCategory(this)">
+          <span data-i18n="cat.presbyopia">Reading glasses & progressive lenses</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="category-content">
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.p1.q">At what age will I need reading glasses?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.p1.a">
+              Most people start to experience presbyopia around age 40, though it varies. We
+              recommend a full eye exam every year so a licensed optometrist can confirm whether you
+              need readers.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.p2.q">How do I estimate my reading power?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.p2.a">
+              Reading power has to be determined by a professional refraction — it can't be
+              self-estimated reliably. lool offers online prescription upload and refraction
+              guidance so the power is exact.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.p3.q"
+                >What's the difference between progressive lenses and reading lenses?</span
+              >
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.p3.a">
+              Progressives give you a seamless distance-to-near transition — ideal for users who
+              need to see far, intermediate and near clearly. Reading lenses are only for close-up
+              viewing (about 30–40 cm).
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.p4.q"
+                >How long does it take to adapt to progressive lenses?</span
+              >
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.p4.a">
+              Adaptation typically takes 1–2 weeks; some people need longer. We recommend wearing
+              them at home first and slowly extending wear time.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.p5.q">What are bifocals? Does lool sell them?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.p5.a">
+              Bifocals have a visible dividing line (distance on top, near on the bottom). lool
+              mainly offers modern progressives instead — the visual transition is more natural and
+              there's no visible line.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.p6.q"
+                >Can I add polarization or photochromic to reading glasses?</span
+              >
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.p6.a">
+              Yes. lool supports custom photochromic lenses (auto-adjusting indoor/outdoor) and
+              polarized lenses (effective glare reduction) — great for users who spend a lot of time
+              outdoors.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ: myopia -->
+      <div class="faq-category">
+        <div class="category-header" onclick="toggleCategory(this)">
+          <span data-i18n="cat.myopia">Eyeglasses & lens choices</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="category-content">
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.m1.q">Does blue-light coating actually work?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.m1.a">
+              Scientifically validated blue-light lenses filter a portion of harmful blue light
+              (415–455 nm), reducing the visual fatigue and dry-eye symptoms caused by long screen
+              sessions.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.m2.q">Which lens index should I pick — 1.56 / 1.61 / 1.67?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.m2.a">
+              The higher the index, the thinner the lens. 1.56 works for low powers (≤ −2.00), 1.61
+              for moderate powers (−2.00 to −4.00), 1.67 and above for high powers (> −4.00).
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.m3.q">Can I order high-myopia glasses (> −6.00) at lool?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.m3.a">
+              Yes. We support single-vision up to −12.00, using high-index material (1.74) to keep
+              the edge thickness reasonable and the glasses comfortable to wear.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.m4.q">Do I need to specify astigmatism separately?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.m4.a">
+              Yes. Please enter the cylinder power and axis from your prescription accurately at
+              checkout — lool will craft astigmatism-correcting lenses to those parameters.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ: frames -->
+      <div class="faq-category">
+        <div class="category-header" onclick="toggleCategory(this)">
+          <span data-i18n="cat.frames">Frames & face shape</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="category-content">
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.f1.q">How do I know whether a frame size fits me?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.f1.a">
+              Every product page lists lens width, bridge width and temple length. You can compare
+              to a pair you already own, or use our AI virtual try-on for a direct visual reference.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.f2.q"
+                >What frames suit round / square / heart-shaped faces?</span
+              >
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.f2.a">
+              Round faces are flattered by square / rectangular frames for added structure; square
+              faces by rounded or aviator shapes that soften the angles; heart-shaped faces by
+              wider-bottom frames (cat-eye, oval) that balance the forehead.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.f3.q">What to pick for a low nose bridge / Asian fit?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.f3.a">
+              We recommend frames with adjustable nose pads (e.g. metal frames), or our TR90 /
+              acetate frames designed for Asian fit — the bridge area sits higher and contours more
+              comfortably.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.f4.q">Titanium, TR90 or acetate — which frame is best?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.f4.a">
+              Titanium is the lightest and corrosion-resistant; TR90 is flexible and
+              shatter-resistant — great for sport and kids; acetate offers rich colors and varied
+              silhouettes. Pick by your needs.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ: ordering -->
+      <div class="faq-category">
+        <div class="category-header" onclick="toggleCategory(this)">
+          <span data-i18n="cat.process">Ordering & prescription</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="category-content">
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.o1.q">What prescription data do I need to order?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.o1.a">
+              Sphere (SPH), cylinder (CYL) and axis for astigmatism, and pupillary distance (PD).
+              For reading needs please also provide the addition power (ADD).
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.o2.q">How do I measure my PD without going to a clinic?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.o2.a">
+              You can measure with a ruler in front of a mirror: look straight ahead and measure the
+              distance between the centers of your two pupils. We also offer a free online PD
+              measurement tool.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.o3.q">Can I still use a prescription from a year ago?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.o3.a">
+              We recommend using prescriptions within a year. Beyond that, your power may have
+              shifted, affecting fit and visual comfort — please re-test.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ: shipping -->
+      <div class="faq-category">
+        <div class="category-header" onclick="toggleCategory(this)">
+          <span data-i18n="cat.shipping">Shipping & after-sales</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="category-content">
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.s1.q">Is shipping free worldwide?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.s1.a">
+              Orders of $69 or more ship free worldwide with standard delivery (5–9 business days).
+              Below $69, a $9.90 shipping fee applies.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.s2.q">Does 30-day returns include custom lenses?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.s2.a">
+              Yes — the 30-day worry-free policy applies to prescription-customized lenses too. If
+              the power doesn't feel right, we'll adjust or replace them for free.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.s3.q"
+                >Is there a frame warranty? What if it wears or breaks?</span
+              >
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.s3.a">
+              All frames come with a 365-day quality warranty. Non-accidental issues (loose hinges,
+              abnormal paint peeling) are repaired or replaced free; accidental damage or normal
+              wear is at the customer's cost.
+            </div>
+          </div>
+          <div class="faq-item" onclick="toggleAnswer(this)">
+            <div class="faq-question">
+              <span data-i18n="faq.s4.q">Can I track my order?</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer" data-i18n="faq.s4.a">
+              You can check production and shipping status in real time on the My Orders page. Once
+              your order ships, we send a tracking number.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div class="contact-section">
+        <div class="contact-title" data-i18n="contact.title">Still need help?</div>
+        <div class="contact-desc" data-i18n="contact.desc">
+          Our support team replies within 24 hours
+        </div>
+        <div class="contact-options">
+          <button class="contact-btn" onclick="window.location.href = 'mailto:support@lool.work'">
+            <i class="fas fa-envelope"></i>
+            <span data-i18n="contact.email">Email support</span>
+          </button>
+          <button class="contact-btn" onclick="onChatClick()">
+            <i class="fas fa-comment-dots"></i>
+            <span data-i18n="contact.chat">Live chat</span>
+          </button>
+        </div>
+        <a href="mailto:support@lool.work" class="email-link">support@lool.work</a>
+      </div>
+
+      <footer>
+        <p data-i18n="footer.copy">© 2026 lool — Style is fairness. Eyewear is freedom.</p>
+        <div class="social-icons">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-tiktok"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-youtube"></i>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      // ---- Language registry ----
+      const LANGS = [
+        { code: "en", label: "EN", flag: "🇺🇸", name: "English", dir: "ltr" },
+        { code: "es", label: "ES", flag: "🇪🇸", name: "Español", dir: "ltr" },
+        { code: "fr", label: "FR", flag: "🇫🇷", name: "Français", dir: "ltr" },
+        { code: "de", label: "DE", flag: "🇩🇪", name: "Deutsch", dir: "ltr" },
+        { code: "it", label: "IT", flag: "🇮🇹", name: "Italiano", dir: "ltr" },
+        { code: "pt", label: "PT", flag: "🇵🇹", name: "Português", dir: "ltr" },
+        { code: "ja", label: "JA", flag: "🇯🇵", name: "日本語", dir: "ltr" },
+        { code: "ko", label: "KO", flag: "🇰🇷", name: "한국어", dir: "ltr" },
+        { code: "zh", label: "ZH", flag: "🇨🇳", name: "中文", dir: "ltr" },
+        { code: "ar", label: "AR", flag: "🇸🇦", name: "العربية", dir: "rtl" },
+      ];
+
+      // ---- Translations ----
+      const T = {
+        en: {
+          "meta.title": "lool · Help Center | Eyewear guide & support",
+          "hero.title": "Help Center",
+          "hero.sub": "Eyewear guide, orders & after-sales — answered in one place",
+          "cards.shipping.title": "Free shipping over $69",
+          "cards.shipping.desc": "Worldwide · 5–9 business days",
+          "cards.returns.title": "30-day worry-free returns",
+          "cards.returns.desc": "Refund / exchange / store credit",
+          "cards.warranty.title": "365-day quality warranty",
+          "cards.warranty.desc": "Free replacement for defects",
+          "cards.tryon.title": "AI virtual try-on",
+          "cards.tryon.desc": "Hundreds of frames in one tap",
+          "cat.presbyopia": "Reading glasses & progressive lenses",
+          "cat.myopia": "Eyeglasses & lens choices",
+          "cat.frames": "Frames & face shape",
+          "cat.process": "Ordering & prescription",
+          "cat.shipping": "Shipping & after-sales",
+          "faq.p1.q": "At what age will I need reading glasses?",
+          "faq.p1.a":
+            "Most people start to experience presbyopia around age 40, though it varies. We recommend a full eye exam every year so a licensed optometrist can confirm whether you need readers.",
+          "faq.p2.q": "How do I estimate my reading power?",
+          "faq.p2.a":
+            "Reading power has to be determined by a professional refraction — it can't be self-estimated reliably. lool offers online prescription upload and refraction guidance so the power is exact.",
+          "faq.p3.q": "What's the difference between progressive lenses and reading lenses?",
+          "faq.p3.a":
+            "Progressives give you a seamless distance-to-near transition — ideal for users who need to see far, intermediate and near clearly. Reading lenses are only for close-up viewing (about 30–40 cm).",
+          "faq.p4.q": "How long does it take to adapt to progressive lenses?",
+          "faq.p4.a":
+            "Adaptation typically takes 1–2 weeks; some people need longer. We recommend wearing them at home first and slowly extending wear time.",
+          "faq.p5.q": "What are bifocals? Does lool sell them?",
+          "faq.p5.a":
+            "Bifocals have a visible dividing line (distance on top, near on the bottom). lool mainly offers modern progressives instead — the visual transition is more natural and there's no visible line.",
+          "faq.p6.q": "Can I add polarization or photochromic to reading glasses?",
+          "faq.p6.a":
+            "Yes. lool supports custom photochromic lenses (auto-adjusting indoor/outdoor) and polarized lenses (effective glare reduction) — great for users who spend a lot of time outdoors.",
+          "faq.m1.q": "Does blue-light coating actually work?",
+          "faq.m1.a":
+            "Scientifically validated blue-light lenses filter a portion of harmful blue light (415–455 nm), reducing the visual fatigue and dry-eye symptoms caused by long screen sessions.",
+          "faq.m2.q": "Which lens index should I pick — 1.56 / 1.61 / 1.67?",
+          "faq.m2.a":
+            "The higher the index, the thinner the lens. 1.56 works for low powers (≤ −2.00), 1.61 for moderate powers (−2.00 to −4.00), 1.67 and above for high powers (> −4.00).",
+          "faq.m3.q": "Can I order high-myopia glasses (> −6.00) at lool?",
+          "faq.m3.a":
+            "Yes. We support single-vision up to −12.00, using high-index material (1.74) to keep the edge thickness reasonable and the glasses comfortable to wear.",
+          "faq.m4.q": "Do I need to specify astigmatism separately?",
+          "faq.m4.a":
+            "Yes. Please enter the cylinder power and axis from your prescription accurately at checkout — lool will craft astigmatism-correcting lenses to those parameters.",
+          "faq.f1.q": "How do I know whether a frame size fits me?",
+          "faq.f1.a":
+            "Every product page lists lens width, bridge width and temple length. You can compare to a pair you already own, or use our AI virtual try-on for a direct visual reference.",
+          "faq.f2.q": "What frames suit round / square / heart-shaped faces?",
+          "faq.f2.a":
+            "Round faces are flattered by square / rectangular frames for added structure; square faces by rounded or aviator shapes that soften the angles; heart-shaped faces by wider-bottom frames (cat-eye, oval) that balance the forehead.",
+          "faq.f3.q": "What to pick for a low nose bridge / Asian fit?",
+          "faq.f3.a":
+            "We recommend frames with adjustable nose pads (e.g. metal frames), or our TR90 / acetate frames designed for Asian fit — the bridge area sits higher and contours more comfortably.",
+          "faq.f4.q": "Titanium, TR90 or acetate — which frame is best?",
+          "faq.f4.a":
+            "Titanium is the lightest and corrosion-resistant; TR90 is flexible and shatter-resistant — great for sport and kids; acetate offers rich colors and varied silhouettes. Pick by your needs.",
+          "faq.o1.q": "What prescription data do I need to order?",
+          "faq.o1.a":
+            "Sphere (SPH), cylinder (CYL) and axis for astigmatism, and pupillary distance (PD). For reading needs please also provide the addition power (ADD).",
+          "faq.o2.q": "How do I measure my PD without going to a clinic?",
+          "faq.o2.a":
+            "You can measure with a ruler in front of a mirror: look straight ahead and measure the distance between the centers of your two pupils. We also offer a free online PD measurement tool.",
+          "faq.o3.q": "Can I still use a prescription from a year ago?",
+          "faq.o3.a":
+            "We recommend using prescriptions within a year. Beyond that, your power may have shifted, affecting fit and visual comfort — please re-test.",
+          "faq.s1.q": "Is shipping free worldwide?",
+          "faq.s1.a":
+            "Orders of $69 or more ship free worldwide with standard delivery (5–9 business days). Below $69, a $9.90 shipping fee applies.",
+          "faq.s2.q": "Does 30-day returns include custom lenses?",
+          "faq.s2.a":
+            "Yes — the 30-day worry-free policy applies to prescription-customized lenses too. If the power doesn't feel right, we'll adjust or replace them for free.",
+          "faq.s3.q": "Is there a frame warranty? What if it wears or breaks?",
+          "faq.s3.a":
+            "All frames come with a 365-day quality warranty. Non-accidental issues (loose hinges, abnormal paint peeling) are repaired or replaced free; accidental damage or normal wear is at the customer's cost.",
+          "faq.s4.q": "Can I track my order?",
+          "faq.s4.a":
+            "You can check production and shipping status in real time on the My Orders page. Once your order ships, we send a tracking number.",
+          "contact.title": "Still need help?",
+          "contact.desc": "Our support team replies within 24 hours",
+          "contact.email": "Email support",
+          "contact.chat": "Live chat",
+          "contact.chatAlert": "Live chat is coming soon — stay tuned.",
+          "footer.copy": "© 2026 lool — Style is fairness. Eyewear is freedom.",
+        },
+        zh: {
+          "meta.title": "lool · 帮助中心 | 配镜指南与售后支持",
+          "hero.title": "帮助中心",
+          "hero.sub": "配镜指南、订单与售后，一站式解答",
+          "cards.shipping.title": "满 $69 免邮",
+          "cards.shipping.desc": "全球配送 · 5–9 个工作日",
+          "cards.returns.title": "30 天无忧退换",
+          "cards.returns.desc": "不满意可退 / 换 / 返积分",
+          "cards.warranty.title": "365 天品质保修",
+          "cards.warranty.desc": "材质 / 工艺问题免费换新",
+          "cards.tryon.title": "AI 虚拟试戴",
+          "cards.tryon.desc": "百款镜框一键上脸",
+          "cat.presbyopia": "老花镜与渐进镜片",
+          "cat.myopia": "近视镜与镜片选择",
+          "cat.frames": "镜框与脸型",
+          "cat.process": "配镜流程与处方",
+          "cat.shipping": "配送与售后",
+          "faq.p1.q": "我多大年纪会需要老花镜？",
+          "faq.p1.a":
+            "通常 40 岁左右开始出现老花症状，具体因人而异。建议每年进行一次全面眼健康检查，由专业验光师确认是否需要配戴老花镜。",
+          "faq.p2.q": "如何估算自己的老花度数？",
+          "faq.p2.a":
+            "老花度数必须通过专业验光确定，无法自行估算。lool 提供在线处方上传与验光指导服务，确保度数精准无误。",
+          "faq.p3.q": "渐进镜片和阅读镜片有什么区别？",
+          "faq.p3.a":
+            "渐进镜片提供从远到近的无缝过渡视觉，适合需要同时看清远、中、近距离的用户；阅读镜片只适合看近（约 30–40 厘米）。",
+          "faq.p4.q": "渐进镜片需要多久才能适应？",
+          "faq.p4.a":
+            "一般需要 1–2 周适应期，部分用户可能需要更长时间。建议初期先在家中使用，逐渐增加佩戴时长。",
+          "faq.p5.q": "什么是双光？lool 卖吗？",
+          "faq.p5.a":
+            "双光镜片是传统分界线设计（镜片上部看远、下部看近），lool 主要提供更现代的渐进镜片，视觉效果更自然。",
+          "faq.p6.q": "我能在老花镜上加偏光或变色吗？",
+          "faq.p6.a":
+            "可以。lool 支持定制变色镜片（室内外自动调光）及偏光镜片（有效防眩光），适合户外活动较多的用户。",
+          "faq.m1.q": "防蓝光镀膜真的有用吗？",
+          "faq.m1.a":
+            "科学认证的防蓝光镜片可有效过滤部分有害蓝光（415–455 nm），减轻长时间面对屏幕导致的视觉疲劳和干眼症状。",
+          "faq.m2.q": "镜片折射率怎么选？1.56 / 1.61 / 1.67 有什么区别？",
+          "faq.m2.a":
+            "折射率越高镜片越薄。1.56 适合低度数（≤ −2.00），1.61 适合中度数（−2.00 至 −4.00），1.67 及以上适合高度数（> −4.00）。",
+          "faq.m3.q": "高度近视（> −6.00）能在 lool 配吗？",
+          "faq.m3.a":
+            "可以。我们支持最高 −12.00 的单光镜片，并采用高折射率材料（1.74）确保镜片边缘厚度适中、佩戴舒适。",
+          "faq.m4.q": "散光需要单独说明吗？",
+          "faq.m4.a":
+            "需要。下单时请准确填写验光单上的散光度数（cylinder）和轴位（axis），lool 将按参数定制散光镜片。",
+          "faq.f1.q": "怎么知道镜框尺寸合不合我？",
+          "faq.f1.a":
+            "每款产品详情页标注了镜片宽度（lens）、鼻梁宽度（bridge）、镜腿长度（temple）。您可参考现有眼镜的尺寸，或使用我们的 AI 试戴功能直观感受。",
+          "faq.f2.q": "圆脸 / 方脸 / 心形脸各适合什么镜框？",
+          "faq.f2.a":
+            "圆脸适合方形 / 矩形框增加立体感；方脸适合圆润或飞行员框柔化棱角；心形脸适合底部较宽的框（如猫眼、椭圆框）平衡额头宽度。",
+          "faq.f3.q": "鼻梁低 / 亚洲鼻型应该选什么？",
+          "faq.f3.a":
+            "建议选择带可调节鼻托的镜架（如金属框），或我们专为亚洲脸型设计的 TR90 / 板材镜架，其鼻托区域更高更贴合。",
+          "faq.f4.q": "钛合金、TR90、板材，哪种镜框最好？",
+          "faq.f4.a":
+            "钛合金最轻且耐腐蚀；TR90 柔韧抗摔，适合运动及儿童；板材色彩丰富，造型多样。根据您的需求选择即可。",
+          "faq.o1.q": "下单需要哪些验光数据？",
+          "faq.o1.a":
+            "球镜度数（sphere）、柱镜散光度数（cylinder）及轴位（axis）、瞳距（PD）。有老花需求请额外提供下加光（ADD）。",
+          "faq.o2.q": "瞳距怎么测？没去诊所测过怎么办？",
+          "faq.o2.a":
+            "您可以用直尺在镜子前自测：双眼正视前方，测量两个瞳孔中心之间的距离。我们也有在线 PD 测量工具免费使用。",
+          "faq.o3.q": "验光单一年了还能用吗？",
+          "faq.o3.a":
+            "建议有效期一年内使用，超过一年可能存在度数变化，影响配镜舒适度和视觉健康，推荐重新验光。",
+          "faq.s1.q": "全球免运费吗？",
+          "faq.s1.a":
+            "订单满 69 美元享全球免费标准配送，5–9 个工作日送达。未满 69 美元需支付 9.9 美元运费。",
+          "faq.s2.q": "30 天无理由退换包含定制镜片吗？",
+          "faq.s2.a":
+            "含处方定制镜片同样适用 30 天无忧退换政策。如因度数不适导致，我们提供免费调整或更换服务。",
+          "faq.s3.q": "镜架有保修吗？磨损 / 断裂怎么办？",
+          "faq.s3.a":
+            "所有镜架享 365 天品质保修，非人为损坏（如铰链松动、漆面非正常脱落）免费维修或更换；人为损坏或正常磨损需自行承担费用。",
+          "faq.s4.q": "可以查订单状态吗？",
+          "faq.s4.a":
+            "您可以在「我的订单」页面实时查看生产及物流状态，订单发货后会同步提供追踪编号。",
+          "contact.title": "还需要帮助吗？",
+          "contact.desc": "我们的客服团队会在 24 小时内回复您",
+          "contact.email": "邮件客服",
+          "contact.chat": "在线聊天",
+          "contact.chatAlert": "在线聊天功能即将开放，敬请期待",
+          "footer.copy": "© 2026 lool — 风格即公平，眼镜即自由。",
+        },
+        es: {
+          "meta.title": "lool · Centro de ayuda | Guía de gafas y soporte",
+          "hero.title": "Centro de ayuda",
+          "hero.sub": "Guía de gafas, pedidos y posventa — todo en un solo lugar",
+          "cards.shipping.title": "Envío gratis desde $69",
+          "cards.shipping.desc": "Mundial · 5–9 días hábiles",
+          "cards.returns.title": "Devoluciones 30 días",
+          "cards.returns.desc": "Reembolso / cambio / saldo en tienda",
+          "cards.warranty.title": "Garantía 365 días",
+          "cards.warranty.desc": "Cambio gratis por defectos",
+          "cards.tryon.title": "Prueba virtual con IA",
+          "cards.tryon.desc": "Cientos de monturas con un toque",
+          "cat.presbyopia": "Gafas de lectura y lentes progresivas",
+          "cat.myopia": "Gafas y elección de lentes",
+          "cat.frames": "Monturas y forma de cara",
+          "cat.process": "Pedido y receta",
+          "cat.shipping": "Envío y posventa",
+          "faq.p1.q": "¿A qué edad necesitaré gafas de lectura?",
+          "faq.p1.a":
+            "La mayoría empieza a notar presbicia hacia los 40 años, aunque varía. Recomendamos una revisión ocular anual para que un optometrista confirme si necesitas gafas de lectura.",
+          "faq.p2.q": "¿Cómo estimo mi graduación de lectura?",
+          "faq.p2.a":
+            "La graduación de lectura debe determinarla un profesional — no se puede estimar de forma fiable por uno mismo. lool ofrece subida de receta y orientación en línea para que la graduación sea exacta.",
+          "faq.p3.q": "¿Qué diferencia hay entre lentes progresivas y lentes de lectura?",
+          "faq.p3.a":
+            "Las progresivas ofrecen una transición continua de lejos a cerca, ideales para quienes necesitan ver con nitidez a distintas distancias. Las de lectura solo sirven para cerca (unos 30–40 cm).",
+          "faq.p4.q": "¿Cuánto tarda la adaptación a las lentes progresivas?",
+          "faq.p4.a":
+            "La adaptación suele durar 1–2 semanas; algunas personas necesitan más. Recomendamos usarlas primero en casa y aumentar el tiempo poco a poco.",
+          "faq.p5.q": "¿Qué son las bifocales? ¿lool las vende?",
+          "faq.p5.a":
+            "Las bifocales tienen una línea visible (lejos arriba, cerca abajo). lool ofrece sobre todo progresivas modernas — la transición es más natural y no hay línea visible.",
+          "faq.p6.q": "¿Puedo añadir polarizado o fotocromático a las gafas de lectura?",
+          "faq.p6.a":
+            "Sí. lool admite lentes fotocromáticas (oscurecimiento automático interior/exterior) y polarizadas (reducen reflejos), perfectas para quienes pasan tiempo al aire libre.",
+          "faq.m1.q": "¿El tratamiento antiluz azul sirve de verdad?",
+          "faq.m1.a":
+            "Las lentes antiluz azul validadas filtran parte de la luz azul nociva (415–455 nm), reduciendo la fatiga visual y el ojo seco asociados a las pantallas.",
+          "faq.m2.q": "¿Qué índice de lente elegir: 1,56 / 1,61 / 1,67?",
+          "faq.m2.a":
+            "A mayor índice, lente más fina. 1,56 para graduaciones bajas (≤ −2,00), 1,61 para medias (−2,00 a −4,00), 1,67 o superior para altas (> −4,00).",
+          "faq.m3.q": "¿Puedo encargar miopía alta (> −6,00) en lool?",
+          "faq.m3.a":
+            "Sí. Aceptamos monofocal hasta −12,00, con material de alto índice (1,74) para mantener el borde fino y un uso cómodo.",
+          "faq.m4.q": "¿Debo indicar el astigmatismo por separado?",
+          "faq.m4.a":
+            "Sí. Al pedir, introduce con precisión la potencia del cilindro y el eje de tu receta — lool fabricará la lente con esos parámetros.",
+          "faq.f1.q": "¿Cómo sé si una montura me queda?",
+          "faq.f1.a":
+            "Cada ficha indica el ancho de lente, ancho de puente y largo de varilla. Puedes compararlo con unas gafas tuyas o usar la prueba virtual con IA.",
+          "faq.f2.q": "¿Qué montura va con cara redonda / cuadrada / corazón?",
+          "faq.f2.a":
+            "La cara redonda gana con formas cuadradas/rectangulares que dan estructura; la cuadrada con redondas o aviador que suavizan los ángulos; la cara de corazón con monturas más anchas abajo (cat-eye, oval) que equilibran la frente.",
+          "faq.f3.q": "¿Qué elegir para puente nasal bajo / encaje asiático?",
+          "faq.f3.a":
+            "Recomendamos monturas con plaquetas ajustables (p. ej. metálicas) o nuestras de TR90 / acetato diseñadas para encaje asiático — la zona del puente queda más alta y cómoda.",
+          "faq.f4.q": "Titanio, TR90 o acetato — ¿cuál es mejor?",
+          "faq.f4.a":
+            "El titanio es el más ligero y resistente a la corrosión; el TR90 es flexible y resistente a impactos, ideal para deporte y niños; el acetato ofrece colores y formas variadas. Elige según tu necesidad.",
+          "faq.o1.q": "¿Qué datos de receta necesito para pedir?",
+          "faq.o1.a":
+            "Esfera (SPH), cilindro (CYL) y eje del astigmatismo, y distancia pupilar (PD). Si necesitas lectura, añade también la adición (ADD).",
+          "faq.o2.q": "¿Cómo mido mi DP sin ir a la clínica?",
+          "faq.o2.a":
+            "Mídelo con una regla frente al espejo: mira al frente y mide la distancia entre los centros de las pupilas. También tenemos una herramienta online gratuita.",
+          "faq.o3.q": "¿Mi receta de hace un año sigue valiendo?",
+          "faq.o3.a":
+            "Recomendamos recetas con menos de un año. Pasado ese plazo la graduación puede haber cambiado y afectar la comodidad — mejor revisar la vista.",
+          "faq.s1.q": "¿El envío es gratis en todo el mundo?",
+          "faq.s1.a":
+            "Pedidos de $69 o más, envío estándar gratis (5–9 días hábiles). Por debajo de $69, el envío cuesta $9,90.",
+          "faq.s2.q": "¿Las devoluciones a 30 días incluyen lentes graduadas?",
+          "faq.s2.a":
+            "Sí — la política de 30 días incluye también las lentes con receta. Si la graduación no es cómoda, ajustamos o cambiamos sin coste.",
+          "faq.s3.q": "¿Hay garantía de montura? ¿Y si se desgasta o se rompe?",
+          "faq.s3.a":
+            "Todas las monturas tienen 365 días de garantía. Defectos (bisagras flojas, desprendimiento anómalo de pintura) se reparan o cambian gratis; el daño accidental o desgaste normal corre por cuenta del cliente.",
+          "faq.s4.q": "¿Puedo seguir mi pedido?",
+          "faq.s4.a":
+            'Sí, en "Mis pedidos" puedes ver el estado de producción y envío en tiempo real. Cuando salga, recibirás un número de seguimiento.',
+          "contact.title": "¿Necesitas más ayuda?",
+          "contact.desc": "Nuestro equipo responde en 24 horas",
+          "contact.email": "Email",
+          "contact.chat": "Chat en vivo",
+          "contact.chatAlert": "El chat en vivo llegará pronto — atento.",
+          "footer.copy": "© 2026 lool — Estilo es justicia. Gafas son libertad.",
+        },
+        fr: {
+          "meta.title": "lool · Centre d'aide | Guide optique et SAV",
+          "hero.title": "Centre d'aide",
+          "hero.sub": "Guide optique, commandes et SAV — toutes vos réponses au même endroit",
+          "cards.shipping.title": "Livraison offerte dès 69 $",
+          "cards.shipping.desc": "Monde entier · 5–9 jours ouvrés",
+          "cards.returns.title": "Retours sous 30 jours",
+          "cards.returns.desc": "Remboursement / échange / avoir",
+          "cards.warranty.title": "Garantie 365 jours",
+          "cards.warranty.desc": "Échange gratuit en cas de défaut",
+          "cards.tryon.title": "Essayage virtuel IA",
+          "cards.tryon.desc": "Des centaines de montures en un clic",
+          "cat.presbyopia": "Lunettes de lecture et verres progressifs",
+          "cat.myopia": "Lunettes et choix de verres",
+          "cat.frames": "Monture et forme de visage",
+          "cat.process": "Commande et ordonnance",
+          "cat.shipping": "Livraison et SAV",
+          "faq.p1.q": "À partir de quel âge ai-je besoin de lunettes de lecture ?",
+          "faq.p1.a":
+            "La presbytie apparaît généralement vers 40 ans, mais cela varie. Nous recommandons un examen ophtalmologique annuel afin qu'un opticien confirme la nécessité de lunettes de lecture.",
+          "faq.p2.q": "Comment estimer ma correction de lecture ?",
+          "faq.p2.a":
+            "La correction de lecture doit être déterminée par un examen professionnel — on ne peut pas l'estimer soi-même de façon fiable. lool propose un dépôt d'ordonnance et un accompagnement en ligne pour une correction précise.",
+          "faq.p3.q": "Quelle différence entre verres progressifs et verres de lecture ?",
+          "faq.p3.a":
+            "Les progressifs offrent une transition continue de loin à près — idéaux si vous devez voir net à toutes les distances. Les verres de lecture servent uniquement pour la vision de près (environ 30–40 cm).",
+          "faq.p4.q": "Combien de temps pour s'adapter aux verres progressifs ?",
+          "faq.p4.a":
+            "L'adaptation prend en général 1 à 2 semaines, parfois plus. Nous conseillons de les porter d'abord à la maison et d'augmenter progressivement le temps de port.",
+          "faq.p5.q": "Qu'est-ce qu'un double foyer ? lool en propose-t-il ?",
+          "faq.p5.a":
+            "Les double-foyer ont une ligne visible (loin en haut, près en bas). lool propose surtout des progressifs modernes — la transition est plus naturelle et sans ligne visible.",
+          "faq.p6.q": "Puis-je ajouter polarisé ou photochromique sur des lunettes de lecture ?",
+          "faq.p6.a":
+            "Oui. lool propose des verres photochromiques (qui s'adaptent à la luminosité) et polarisés (anti-éblouissement), parfaits pour les usages en extérieur.",
+          "faq.m1.q": "Le traitement anti-lumière bleue est-il vraiment utile ?",
+          "faq.m1.a":
+            "Les verres anti-lumière bleue validés filtrent une partie de la lumière bleue nocive (415–455 nm), réduisant la fatigue oculaire et la sécheresse liées aux écrans.",
+          "faq.m2.q": "Quel indice de verre choisir : 1,56 / 1,61 / 1,67 ?",
+          "faq.m2.a":
+            "Plus l'indice est élevé, plus le verre est fin. 1,56 pour les faibles corrections (≤ −2,00), 1,61 pour les moyennes (−2,00 à −4,00), 1,67 et plus pour les fortes (> −4,00).",
+          "faq.m3.q": "Forte myopie (> −6,00), puis-je commander chez lool ?",
+          "faq.m3.a":
+            "Oui. Nous proposons l'unifocal jusqu'à −12,00, en matériau haut indice (1,74) pour garder une épaisseur de bord raisonnable et un port confortable.",
+          "faq.m4.q": "Faut-il préciser l'astigmatisme séparément ?",
+          "faq.m4.a":
+            "Oui. Renseignez précisément le cylindre et l'axe figurant sur votre ordonnance — lool taillera les verres selon ces paramètres.",
+          "faq.f1.q": "Comment savoir si une monture me va ?",
+          "faq.f1.a":
+            "Chaque fiche produit indique la largeur du verre, la largeur du pont et la longueur des branches. Comparez avec vos lunettes actuelles ou utilisez l'essayage virtuel IA.",
+          "faq.f2.q": "Quelle monture pour un visage rond / carré / en cœur ?",
+          "faq.f2.a":
+            "Visage rond : montures carrées/rectangulaires pour structurer. Visage carré : montures rondes ou aviateur pour adoucir. Visage en cœur : montures plus larges en bas (cat-eye, ovale) pour équilibrer le front.",
+          "faq.f3.q": "Quel choix pour un nez bas / fit asiatique ?",
+          "faq.f3.a":
+            "Préférez des montures à plaquettes ajustables (métal) ou nos modèles TR90 / acétate conçus pour le fit asiatique — la zone du pont est plus haute et plus confortable.",
+          "faq.f4.q": "Titane, TR90 ou acétate — quelle matière choisir ?",
+          "faq.f4.a":
+            "Le titane est le plus léger et résistant à la corrosion ; le TR90 est flexible et incassable, idéal pour le sport et les enfants ; l'acétate offre des couleurs et des formes très variées. À choisir selon vos besoins.",
+          "faq.o1.q": "Quelles données d'ordonnance dois-je fournir pour commander ?",
+          "faq.o1.a":
+            "Sphère (SPH), cylindre (CYL) et axe pour l'astigmatisme, ainsi que l'écart pupillaire (PD). Pour la lecture, ajoutez aussi l'addition (ADD).",
+          "faq.o2.q": "Comment mesurer mon écart pupillaire sans cabinet ?",
+          "faq.o2.a":
+            "Devant un miroir, regardez droit devant vous et mesurez la distance entre les centres des deux pupilles avec une règle. Nous proposons aussi un outil en ligne gratuit.",
+          "faq.o3.q": "Une ordonnance d'un an est-elle encore valable ?",
+          "faq.o3.a":
+            "Nous recommandons des ordonnances de moins d'un an. Au-delà, la correction peut avoir évolué et nuire au confort — il vaut mieux refaire un examen.",
+          "faq.s1.q": "La livraison est-elle gratuite dans le monde ?",
+          "faq.s1.a":
+            "Commandes de 69 $ et plus : livraison standard offerte (5–9 jours ouvrés). En dessous, 9,90 $ de frais.",
+          "faq.s2.q": "Les retours sous 30 jours couvrent-ils les verres correcteurs ?",
+          "faq.s2.a":
+            "Oui — la garantie 30 jours s'applique aussi aux verres taillés sur ordonnance. Si la correction ne convient pas, nous ajustons ou remplaçons gratuitement.",
+          "faq.s3.q": "Y a-t-il une garantie sur la monture ? Usure ou casse ?",
+          "faq.s3.a":
+            "Toutes nos montures sont garanties 365 jours. Les défauts non liés à un usage anormal (charnières lâches, peinture qui s'écaille) sont réparés ou remplacés gratuitement ; la casse accidentelle et l'usure normale restent à votre charge.",
+          "faq.s4.q": "Puis-je suivre ma commande ?",
+          "faq.s4.a":
+            "Oui, depuis « Mes commandes » vous voyez le statut de fabrication et d'expédition en temps réel. Un numéro de suivi vous est envoyé dès l'expédition.",
+          "contact.title": "Besoin d'aide supplémentaire ?",
+          "contact.desc": "Notre équipe répond sous 24 heures",
+          "contact.email": "Email",
+          "contact.chat": "Chat en direct",
+          "contact.chatAlert": "Le chat en direct arrive bientôt — restez à l'écoute.",
+          "footer.copy": "© 2026 lool — Le style, une équité. La lunette, une liberté.",
+        },
+        de: {
+          "meta.title": "lool · Hilfecenter | Brillenratgeber & Support",
+          "hero.title": "Hilfecenter",
+          "hero.sub": "Brillenratgeber, Bestellungen & After-Sales — alles an einem Ort",
+          "cards.shipping.title": "Gratis Versand ab 69 $",
+          "cards.shipping.desc": "Weltweit · 5–9 Werktage",
+          "cards.returns.title": "30 Tage Rückgabe",
+          "cards.returns.desc": "Rückerstattung / Tausch / Guthaben",
+          "cards.warranty.title": "365 Tage Garantie",
+          "cards.warranty.desc": "Gratis Ersatz bei Mängeln",
+          "cards.tryon.title": "KI-Virtual-Try-On",
+          "cards.tryon.desc": "Hunderte Fassungen mit einem Tipp",
+          "cat.presbyopia": "Lesebrillen & Gleitsichtgläser",
+          "cat.myopia": "Brillen & Glaswahl",
+          "cat.frames": "Fassung & Gesichtsform",
+          "cat.process": "Bestellung & Rezept",
+          "cat.shipping": "Versand & After-Sales",
+          "faq.p1.q": "Ab welchem Alter brauche ich eine Lesebrille?",
+          "faq.p1.a":
+            "Die meisten Menschen bekommen ab etwa 40 Jahren Alterssichtigkeit; das ist individuell. Wir empfehlen einen jährlichen Sehtest, damit ein Optometrist klären kann, ob eine Lesebrille nötig ist.",
+          "faq.p2.q": "Wie schätze ich meine Lesestärke ein?",
+          "faq.p2.a":
+            "Die Lesestärke muss professionell ermittelt werden — eine zuverlässige Selbstschätzung ist nicht möglich. lool bietet Online-Rezept-Upload und Refraktions-Guidance für eine exakte Stärke.",
+          "faq.p3.q": "Was ist der Unterschied zwischen Gleitsichtgläsern und Lesegläsern?",
+          "faq.p3.a":
+            "Gleitsichtgläser bieten einen nahtlosen Übergang von Ferne zu Nähe — ideal, wenn alle Entfernungen scharf sein sollen. Lesegläser eignen sich nur für Nahsicht (ca. 30–40 cm).",
+          "faq.p4.q": "Wie lange dauert die Eingewöhnung an Gleitsichtgläser?",
+          "faq.p4.a":
+            "Üblich sind 1–2 Wochen; manche brauchen länger. Wir empfehlen, die Brille zunächst zu Hause zu tragen und die Tragezeit schrittweise zu erhöhen.",
+          "faq.p5.q": "Was sind Bifokalgläser? Verkauft lool sie?",
+          "faq.p5.a":
+            "Bifokalgläser haben eine sichtbare Trennlinie (oben Ferne, unten Nähe). lool bietet vor allem moderne Gleitsichtgläser — der Übergang ist natürlicher und ohne sichtbare Linie.",
+          "faq.p6.q": "Kann ich Polarisation oder Selbsttönung zur Lesebrille hinzufügen?",
+          "faq.p6.a":
+            "Ja. lool fertigt selbsttönende (innen/außen automatisch) und polarisierte Gläser (wirksamer Blendschutz) — ideal für Aktivitäten im Freien.",
+          "faq.m1.q": "Bringt eine Blaulichtbeschichtung wirklich etwas?",
+          "faq.m1.a":
+            "Wissenschaftlich geprüfte Blaulichtgläser filtern einen Teil des schädlichen Blaulichts (415–455 nm) und mindern die Augenermüdung und das trockene Auge bei langem Bildschirmgebrauch.",
+          "faq.m2.q": "Welcher Glasindex passt — 1,56 / 1,61 / 1,67?",
+          "faq.m2.a":
+            "Je höher der Index, desto dünner das Glas. 1,56 für niedrige Stärken (≤ −2,00), 1,61 für mittlere (−2,00 bis −4,00), 1,67 und höher für hohe Stärken (> −4,00).",
+          "faq.m3.q": "Hohe Myopie (> −6,00) — kann ich bei lool bestellen?",
+          "faq.m3.a":
+            "Ja. Wir liefern Einstärkengläser bis −12,00 in hochbrechendem Material (1,74), damit die Glaskante moderat bleibt und der Tragekomfort stimmt.",
+          "faq.m4.q": "Muss ich Astigmatismus separat angeben?",
+          "faq.m4.a":
+            "Ja. Geben Sie Zylinder und Achse aus Ihrem Rezept genau ein — lool fertigt die Gläser nach diesen Werten.",
+          "faq.f1.q": "Wie weiß ich, ob eine Fassung mir passt?",
+          "faq.f1.a":
+            "Auf jeder Produktseite finden Sie Glasbreite, Stegbreite und Bügellänge. Vergleichen Sie mit Ihrer aktuellen Brille oder probieren Sie virtuell per KI.",
+          "faq.f2.q": "Welche Fassung für rundes / eckiges / herzförmiges Gesicht?",
+          "faq.f2.a":
+            "Rundes Gesicht: eckige/rechteckige Fassungen geben Struktur. Eckiges Gesicht: runde oder Aviator-Formen weichen die Kanten ab. Herzförmig (breite Stirn, schmales Kinn): unten breitere Fassungen (Cat-Eye, oval) balancieren die Proportionen.",
+          "faq.f3.q": "Was passt bei niedrigem Nasensteg / Asian Fit?",
+          "faq.f3.a":
+            "Wählen Sie Fassungen mit verstellbaren Nasenpads (z. B. Metall) oder unsere TR90- / Acetat-Modelle im Asian Fit — der Steg sitzt höher und liegt angenehmer auf.",
+          "faq.f4.q": "Titan, TR90 oder Acetat — was ist am besten?",
+          "faq.f4.a":
+            "Titan ist am leichtesten und korrosionsbeständig; TR90 ist flexibel und bruchsicher — perfekt für Sport und Kinder; Acetat bietet die meisten Farben und Formen. Wählen Sie nach Bedarf.",
+          "faq.o1.q": "Welche Rezeptdaten brauche ich zum Bestellen?",
+          "faq.o1.a":
+            "Sphäre (SPH), Zylinder (CYL) und Achse, dazu Pupillendistanz (PD). Für Lesebrillen zusätzlich die Addition (ADD).",
+          "faq.o2.q": "Wie messe ich meine PD ohne Praxisbesuch?",
+          "faq.o2.a":
+            "Vor dem Spiegel geradeaus schauen und mit einem Lineal den Abstand zwischen den Pupillenmitten messen. Wir bieten auch ein kostenloses Online-PD-Tool.",
+          "faq.o3.q": "Ist mein einjähriges Rezept noch gültig?",
+          "faq.o3.a":
+            "Wir empfehlen Rezepte, die nicht älter als ein Jahr sind. Danach kann sich die Stärke verändert haben und den Komfort beeinträchtigen — bitte erneut messen lassen.",
+          "faq.s1.q": "Ist der weltweite Versand kostenlos?",
+          "faq.s1.a":
+            "Bestellungen ab 69 $: weltweit kostenloser Standardversand (5–9 Werktage). Unter 69 $ fallen 9,90 $ Versand an.",
+          "faq.s2.q": "Gelten 30 Tage Rückgabe auch für individuelle Gläser?",
+          "faq.s2.a":
+            "Ja — die 30-Tage-Sorglos-Rückgabe gilt auch für rezeptgefertigte Gläser. Wenn die Stärke unpassend wirkt, justieren oder ersetzen wir kostenlos.",
+          "faq.s3.q": "Gibt es Garantie auf die Fassung? Verschleiß / Bruch?",
+          "faq.s3.a":
+            "Alle Fassungen haben 365 Tage Garantie. Nicht-fahrlässige Mängel (lose Scharniere, unnormales Abblättern der Beschichtung) reparieren oder ersetzen wir kostenlos; selbstverschuldete Schäden oder normaler Verschleiß sind nicht abgedeckt.",
+          "faq.s4.q": "Kann ich meine Bestellung verfolgen?",
+          "faq.s4.a":
+            'Ja, unter „Meine Bestellungen" sehen Sie Fertigungs- und Versandstatus in Echtzeit. Nach Versand erhalten Sie eine Sendungsnummer.',
+          "contact.title": "Brauchen Sie weitere Hilfe?",
+          "contact.desc": "Unser Team antwortet innerhalb von 24 Stunden",
+          "contact.email": "E-Mail",
+          "contact.chat": "Live-Chat",
+          "contact.chatAlert": "Der Live-Chat kommt bald — bleiben Sie dran.",
+          "footer.copy": "© 2026 lool — Stil ist Fairness. Brille ist Freiheit.",
+        },
+        it: {
+          "meta.title": "lool · Centro assistenza | Guida occhiali e supporto",
+          "hero.title": "Centro assistenza",
+          "hero.sub": "Guida occhiali, ordini e post-vendita — tutte le risposte in un posto solo",
+          "cards.shipping.title": "Spedizione gratis da $69",
+          "cards.shipping.desc": "In tutto il mondo · 5–9 giorni lavorativi",
+          "cards.returns.title": "Resi 30 giorni",
+          "cards.returns.desc": "Rimborso / cambio / credito",
+          "cards.warranty.title": "Garanzia 365 giorni",
+          "cards.warranty.desc": "Sostituzione gratuita per difetti",
+          "cards.tryon.title": "Prova virtuale AI",
+          "cards.tryon.desc": "Centinaia di montature in un tap",
+          "cat.presbyopia": "Occhiali da lettura e lenti progressive",
+          "cat.myopia": "Occhiali e scelta delle lenti",
+          "cat.frames": "Montatura e forma del viso",
+          "cat.process": "Ordine e ricetta",
+          "cat.shipping": "Spedizione e post-vendita",
+          "faq.p1.q": "A che età servono gli occhiali da lettura?",
+          "faq.p1.a":
+            "La presbiopia di solito compare verso i 40 anni, ma varia. Consigliamo un controllo oculistico annuale per verificare con un professionista se servono occhiali da lettura.",
+          "faq.p2.q": "Come stimo la mia gradazione da lettura?",
+          "faq.p2.a":
+            "La gradazione da lettura va determinata da un professionista — non è stimabile in modo affidabile da soli. lool offre il caricamento della ricetta e supporto online perché sia precisa.",
+          "faq.p3.q": "Che differenza c'è tra lenti progressive e lenti da lettura?",
+          "faq.p3.a":
+            "Le progressive offrono una transizione continua tra lontano e vicino — ideali per chi deve vedere bene a tutte le distanze. Le lenti da lettura servono solo per il vicino (30–40 cm).",
+          "faq.p4.q": "Quanto dura l'adattamento alle progressive?",
+          "faq.p4.a":
+            "In genere 1–2 settimane; ad alcuni serve più tempo. Conviene indossarle prima a casa e aumentare gradualmente il tempo di utilizzo.",
+          "faq.p5.q": "Cosa sono i bifocali? lool li vende?",
+          "faq.p5.a":
+            "I bifocali hanno una riga visibile (lontano in alto, vicino in basso). lool offre soprattutto progressive moderne — la transizione è più naturale e senza riga visibile.",
+          "faq.p6.q": "Posso aggiungere polarizzato o fotocromatico agli occhiali da lettura?",
+          "faq.p6.a":
+            "Sì. lool produce lenti fotocromatiche (si scuriscono in automatico fuori/dentro) e polarizzate (anti-riflesso) — perfette per chi sta spesso all'aperto.",
+          "faq.m1.q": "Il trattamento anti-luce blu funziona davvero?",
+          "faq.m1.a":
+            "Le lenti anti-luce blu certificate filtrano una parte della luce blu nociva (415–455 nm), riducendo l'affaticamento visivo e la secchezza causati dagli schermi.",
+          "faq.m2.q": "Quale indice di lente scegliere — 1,56 / 1,61 / 1,67?",
+          "faq.m2.a":
+            "Indice più alto = lente più sottile. 1,56 per gradazioni basse (≤ −2,00), 1,61 per medie (−2,00 a −4,00), 1,67 e oltre per alte (> −4,00).",
+          "faq.m3.q": "Posso ordinare miopia alta (> −6,00) su lool?",
+          "faq.m3.a":
+            "Sì. Lavoriamo monofocali fino a −12,00 con materiale ad alto indice (1,74) per mantenere bordi ragionevoli e comfort di utilizzo.",
+          "faq.m4.q": "Devo indicare l'astigmatismo a parte?",
+          "faq.m4.a":
+            "Sì. In fase d'ordine inserisci con precisione cilindro e asse della ricetta — lool realizzerà le lenti su quei parametri.",
+          "faq.f1.q": "Come capisco se una montatura mi sta bene?",
+          "faq.f1.a":
+            "Ogni scheda riporta larghezza lente, larghezza ponte e lunghezza asta. Puoi confrontare con i tuoi occhiali o usare la prova virtuale AI.",
+          "faq.f2.q": "Che montatura per viso tondo / quadrato / a cuore?",
+          "faq.f2.a":
+            "Viso tondo: forme quadrate/rettangolari aggiungono struttura. Viso quadrato: forme rotonde o aviator addolciscono gli spigoli. Viso a cuore: montature più larghe in basso (cat-eye, ovale) equilibrano la fronte.",
+          "faq.f3.q": "Per ponte basso / fit asiatico cosa scegliere?",
+          "faq.f3.a":
+            "Consigliamo montature con naselli regolabili (es. metallo) o i nostri modelli TR90 / acetato pensati per il fit asiatico — la zona del ponte è più alta e più comoda.",
+          "faq.f4.q": "Titanio, TR90 o acetato — qual è il migliore?",
+          "faq.f4.a":
+            "Titanio: il più leggero e resistente alla corrosione. TR90: flessibile e infrangibile, ottimo per sport e bambini. Acetato: tanti colori e forme. Scegli in base alle esigenze.",
+          "faq.o1.q": "Quali dati della ricetta servono per ordinare?",
+          "faq.o1.a":
+            "Sfera (SPH), cilindro (CYL) e asse dell'astigmatismo, e la distanza pupillare (PD). Per la lettura serve anche l'addizione (ADD).",
+          "faq.o2.q": "Come misuro la PD senza andare in studio?",
+          "faq.o2.a":
+            "Davanti a uno specchio, guarda dritto e misura con un righello la distanza tra i centri delle pupille. Offriamo anche uno strumento online gratuito.",
+          "faq.o3.q": "La ricetta di un anno fa è ancora valida?",
+          "faq.o3.a":
+            "Meglio usarne una di meno di un anno. Oltre, la gradazione può essere cambiata e ridurre il comfort — meglio rifare il controllo.",
+          "faq.s1.q": "La spedizione è gratuita in tutto il mondo?",
+          "faq.s1.a":
+            "Ordini da $69 in su: spedizione standard gratuita (5–9 giorni lavorativi). Sotto $69, costo di spedizione $9,90.",
+          "faq.s2.q": "I resi a 30 giorni includono le lenti graduate?",
+          "faq.s2.a":
+            "Sì — la garanzia 30 giorni vale anche per le lenti su misura. Se la gradazione non risulta comoda, regoliamo o sostituiamo gratis.",
+          "faq.s3.q": "C'è garanzia sulla montatura? Usura / rottura?",
+          "faq.s3.a":
+            "Tutte le montature hanno garanzia 365 giorni. I difetti non da uso improprio (cerniere lente, distacco anomalo della vernice) sono riparati o sostituiti gratis; i danni accidentali o l'usura normale sono a carico del cliente.",
+          "faq.s4.q": "Posso seguire il mio ordine?",
+          "faq.s4.a":
+            'Sì, in "I miei ordini" vedi in tempo reale lo stato di produzione e spedizione. Alla spedizione ti inviamo il numero di tracking.',
+          "contact.title": "Hai bisogno di altra assistenza?",
+          "contact.desc": "Il nostro team risponde entro 24 ore",
+          "contact.email": "Email",
+          "contact.chat": "Chat live",
+          "contact.chatAlert": "La chat live arriva presto — resta sintonizzato.",
+          "footer.copy": "© 2026 lool — Stile è equità. Occhiali è libertà.",
+        },
+        pt: {
+          "meta.title": "lool · Central de ajuda | Guia de óculos e suporte",
+          "hero.title": "Central de ajuda",
+          "hero.sub": "Guia de óculos, pedidos e pós-venda — tudo num só lugar",
+          "cards.shipping.title": "Frete grátis acima de $69",
+          "cards.shipping.desc": "Mundo todo · 5–9 dias úteis",
+          "cards.returns.title": "Devoluções em 30 dias",
+          "cards.returns.desc": "Reembolso / troca / crédito",
+          "cards.warranty.title": "Garantia de 365 dias",
+          "cards.warranty.desc": "Troca gratuita por defeitos",
+          "cards.tryon.title": "Prova virtual com IA",
+          "cards.tryon.desc": "Centenas de armações em um toque",
+          "cat.presbyopia": "Óculos de leitura e lentes progressivas",
+          "cat.myopia": "Óculos e escolha das lentes",
+          "cat.frames": "Armação e formato do rosto",
+          "cat.process": "Pedido e receita",
+          "cat.shipping": "Envio e pós-venda",
+          "faq.p1.q": "Com que idade vou precisar de óculos de leitura?",
+          "faq.p1.a":
+            "A maioria começa a sentir presbiopia por volta dos 40 anos, mas varia. Recomendamos um exame oftalmológico anual para que um profissional confirme a necessidade.",
+          "faq.p2.q": "Como estimo a minha graduação de leitura?",
+          "faq.p2.a":
+            "A graduação de leitura precisa de um exame profissional — não dá para estimar de forma confiável sozinho. A lool oferece upload de receita e orientação online para uma graduação exata.",
+          "faq.p3.q": "Qual a diferença entre lentes progressivas e lentes de leitura?",
+          "faq.p3.a":
+            "As progressivas oferecem uma transição contínua entre longe e perto — ideais para quem precisa enxergar bem em várias distâncias. As de leitura servem só para perto (cerca de 30–40 cm).",
+          "faq.p4.q": "Quanto tempo leva para adaptar às progressivas?",
+          "faq.p4.a":
+            "Em geral 1–2 semanas; alguns precisam de mais. Sugerimos usar primeiro em casa e ir aumentando o tempo aos poucos.",
+          "faq.p5.q": "O que são bifocais? A lool vende?",
+          "faq.p5.a":
+            "Os bifocais têm uma linha visível (longe em cima, perto embaixo). A lool foca em progressivas modernas — a transição é mais natural e sem linha visível.",
+          "faq.p6.q": "Posso colocar polarizado ou fotossensível em óculos de leitura?",
+          "faq.p6.a":
+            "Sim. A lool faz lentes fotossensíveis (escurecem ao sair ao sol) e polarizadas (reduzem reflexos) — ótimas para quem fica muito ao ar livre.",
+          "faq.m1.q": "O tratamento anti-luz azul funciona mesmo?",
+          "faq.m1.a":
+            "Lentes anti-luz azul validadas cientificamente filtram parte da luz azul nociva (415–455 nm), reduzindo fadiga visual e olho seco causados por muito tempo de tela.",
+          "faq.m2.q": "Qual índice de lente escolher — 1,56 / 1,61 / 1,67?",
+          "faq.m2.a":
+            "Quanto maior o índice, mais fina a lente. 1,56 para grau baixo (≤ −2,00), 1,61 para médio (−2,00 a −4,00), 1,67 e acima para grau alto (> −4,00).",
+          "faq.m3.q": "Posso pedir miopia alta (> −6,00) na lool?",
+          "faq.m3.a":
+            "Sim. Trabalhamos monofocais até −12,00 com material de alto índice (1,74) para manter a espessura razoável e o conforto ao uso.",
+          "faq.m4.q": "Preciso informar o astigmatismo separadamente?",
+          "faq.m4.a":
+            "Sim. No pedido, informe com precisão o cilindro e o eixo da sua receita — a lool fará as lentes conforme esses valores.",
+          "faq.f1.q": "Como saber se uma armação serve para mim?",
+          "faq.f1.a":
+            "Cada ficha mostra a largura da lente, da ponte e do haste. Compare com um óculos que você já tenha ou use a prova virtual com IA.",
+          "faq.f2.q": "Que armação combina com rosto redondo / quadrado / coração?",
+          "faq.f2.a":
+            "Rosto redondo: armações quadradas/retangulares dão estrutura. Rosto quadrado: redondas ou aviador suavizam os ângulos. Rosto coração: armações mais largas em baixo (gatinho, oval) equilibram a testa.",
+          "faq.f3.q": "O que escolher para ponte nasal baixa / asian fit?",
+          "faq.f3.a":
+            "Recomendamos armações com plaquetas ajustáveis (ex.: metal) ou nossos modelos TR90 / acetato em asian fit — a região da ponte é mais alta e confortável.",
+          "faq.f4.q": "Titânio, TR90 ou acetato — qual é melhor?",
+          "faq.f4.a":
+            "Titânio é o mais leve e resistente a corrosão; TR90 é flexível e resistente a impactos, ótimo para esporte e crianças; acetato traz mais cores e formatos. Escolha pelo seu uso.",
+          "faq.o1.q": "Que dados de receita preciso para pedir?",
+          "faq.o1.a":
+            "Esférico (SPH), cilíndrico (CYL) e eixo do astigmatismo, e distância pupilar (PD). Se for para leitura, inclua também a adição (ADD).",
+          "faq.o2.q": "Como meço a minha DP sem ir ao consultório?",
+          "faq.o2.a":
+            "Em frente ao espelho, olhe para o horizonte e meça com uma régua a distância entre os centros das pupilas. Também temos uma ferramenta online gratuita.",
+          "faq.o3.q": "A minha receita de um ano ainda vale?",
+          "faq.o3.a":
+            "Recomendamos receitas com menos de um ano. Acima disso a graduação pode ter mudado e afetar o conforto — melhor fazer outro exame.",
+          "faq.s1.q": "O frete é grátis no mundo todo?",
+          "faq.s1.a":
+            "Pedidos de $69 em diante: frete padrão grátis (5–9 dias úteis). Abaixo de $69, frete de $9,90.",
+          "faq.s2.q": "A devolução em 30 dias inclui lentes com grau?",
+          "faq.s2.a":
+            "Sim — a política de 30 dias vale também para lentes feitas sob receita. Se a graduação não ficar confortável, ajustamos ou trocamos sem custo.",
+          "faq.s3.q": "Tem garantia na armação? Desgaste / quebra?",
+          "faq.s3.a":
+            "Todas as armações têm garantia de 365 dias. Defeitos não acidentais (dobradiças soltas, pintura descascando) são reparados ou trocados gratuitamente; danos acidentais ou desgaste natural ficam por conta do cliente.",
+          "faq.s4.q": "Dá para acompanhar o pedido?",
+          "faq.s4.a":
+            'Sim, em "Meus pedidos" você acompanha o status de produção e envio em tempo real. Ao despachar, enviamos o código de rastreio.',
+          "contact.title": "Precisa de mais ajuda?",
+          "contact.desc": "Nosso time responde em 24 horas",
+          "contact.email": "E-mail",
+          "contact.chat": "Chat ao vivo",
+          "contact.chatAlert": "O chat ao vivo está chegando — fique atento.",
+          "footer.copy": "© 2026 lool — Estilo é justiça. Óculos é liberdade.",
+        },
+        ja: {
+          "meta.title": "lool · ヘルプセンター | メガネ選びとサポート",
+          "hero.title": "ヘルプセンター",
+          "hero.sub": "メガネ選び・ご注文・アフターサービスをまとめてサポート",
+          "cards.shipping.title": "$69 以上で送料無料",
+          "cards.shipping.desc": "世界中へ配送 · 5〜9 営業日",
+          "cards.returns.title": "30 日間返品交換",
+          "cards.returns.desc": "返金 / 交換 / ストアクレジット",
+          "cards.warranty.title": "365 日品質保証",
+          "cards.warranty.desc": "不具合は無料で新品交換",
+          "cards.tryon.title": "AI バーチャル試着",
+          "cards.tryon.desc": "数百種類のフレームをワンタップで",
+          "cat.presbyopia": "老眼鏡と累進レンズ",
+          "cat.myopia": "近視メガネとレンズ選び",
+          "cat.frames": "フレームと顔の形",
+          "cat.process": "ご注文の流れと処方箋",
+          "cat.shipping": "配送とアフターサービス",
+          "faq.p1.q": "何歳ごろから老眼鏡が必要になりますか？",
+          "faq.p1.a":
+            "一般的には 40 歳前後で老眼の症状が出始めますが、個人差があります。眼科で年に 1 回の検査を受け、老眼鏡が必要かどうかを確認することをおすすめします。",
+          "faq.p2.q": "自分の老眼の度数を見当付けるには？",
+          "faq.p2.a":
+            "老眼度数は専門の検眼で決める必要があり、自分で正確に推定することはできません。lool はオンラインで処方箋アップロードと検眼サポートを提供し、度数を正確に合わせます。",
+          "faq.p3.q": "累進レンズと老眼レンズの違いは？",
+          "faq.p3.a":
+            "累進レンズは遠・中・近の視野をなめらかにつなげるため、複数距離を見る方に向いています。老眼レンズは近距離（約 30〜40cm）専用です。",
+          "faq.p4.q": "累進レンズに慣れるのにどれくらいかかりますか？",
+          "faq.p4.a":
+            "通常 1〜2 週間で慣れますが、もう少しかかる場合もあります。まずは室内で使い、少しずつ装用時間を伸ばしてください。",
+          "faq.p5.q": "バイフォーカル（二重焦点）とは？lool では扱っていますか？",
+          "faq.p5.a":
+            "バイフォーカルはレンズの上が遠用、下が近用で境界線が見える設計です。lool はより自然な累進レンズを中心にご提供しており、見た目にも線がありません。",
+          "faq.p6.q": "老眼鏡に偏光や調光を付けられますか？",
+          "faq.p6.a":
+            "可能です。lool では調光レンズ（屋内外で自動的に濃度が変化）や偏光レンズ（眩しさを抑制）に対応しており、屋外でのご使用にも最適です。",
+          "faq.m1.q": "ブルーライトカットは本当に効きますか？",
+          "faq.m1.a":
+            "科学的に検証されたブルーライトカットレンズは、有害なブルーライト（415〜455nm）の一部をカットし、長時間の画面作業による眼精疲労やドライアイを軽減します。",
+          "faq.m2.q": "レンズの屈折率は 1.56 / 1.61 / 1.67 をどう選ぶ？",
+          "faq.m2.a":
+            "屈折率が高いほどレンズは薄くなります。1.56 は低度数（≤ −2.00）、1.61 は中度数（−2.00〜−4.00）、1.67 以上は高度数（> −4.00）に適しています。",
+          "faq.m3.q": "強度近視（> −6.00）でも lool で注文できますか？",
+          "faq.m3.a":
+            "はい。−12.00 までの単焦点レンズに対応しており、高屈折率素材（1.74）を採用してエッジの厚みを抑え、装用感を快適に保ちます。",
+          "faq.m4.q": "乱視は別途指定する必要がありますか？",
+          "faq.m4.a":
+            "はい。ご注文時に処方箋の乱視度数（cylinder）と軸（axis）を正確にご入力ください。lool はその数値どおりに乱視用レンズを作製します。",
+          "faq.f1.q": "フレームのサイズが自分に合うかどうかは？",
+          "faq.f1.a":
+            "各商品ページにレンズ幅・ブリッジ幅・テンプル長を記載しています。お手持ちのメガネと比較するか、AI バーチャル試着でも直感的にご確認いただけます。",
+          "faq.f2.q": "丸顔 / 四角顔 / ハート型に合うフレームは？",
+          "faq.f2.a":
+            "丸顔はスクエア / レクタングルで輪郭を引き締め、四角顔は丸みのある形やアビエーターで角を和らげ、ハート型は下幅広（キャットアイ・オーバル）で額の幅を整えるのが目安です。",
+          "faq.f3.q": "鼻が低い / アジアンフィットには何が良い？",
+          "faq.f3.a":
+            "調節式ノーズパッド付きのフレーム（金属など）や、アジアンフィット設計の TR90 / アセテート モデルがおすすめです。ブリッジ位置が高く、フィット感が向上します。",
+          "faq.f4.q": "チタン・TR90・アセテートのうち、どのフレームが一番良いですか？",
+          "faq.f4.a":
+            "チタンは最軽量で耐腐食性が高く、TR90 はしなやかで耐衝撃性に優れ、スポーツやお子様向きです。アセテートは色柄が豊富でデザイン性が高め。用途に合わせてお選びください。",
+          "faq.o1.q": "注文時に必要な処方データは？",
+          "faq.o1.a":
+            "球面度数（SPH）、円柱度数（CYL）と軸（AXIS）、瞳孔間距離（PD）。老眼の場合は加入度（ADD）もご用意ください。",
+          "faq.o2.q": "クリニックに行っていない場合、PD はどう測る？",
+          "faq.o2.a":
+            "鏡の前で正面を見ながら、定規で両瞳孔の中心間距離を測ってください。lool のオンライン PD 測定ツールも無料でご利用いただけます。",
+          "faq.o3.q": "1 年前の処方箋でも使えますか？",
+          "faq.o3.a":
+            "処方箋は 1 年以内のご使用を推奨します。それ以上経つと度数が変化している可能性があり、装用感に影響します。再検眼をおすすめします。",
+          "faq.s1.q": "全世界送料無料ですか？",
+          "faq.s1.a":
+            "69 ドル以上のご注文は世界中送料無料（標準配送 5〜9 営業日）。69 ドル未満は送料 9.90 ドルです。",
+          "faq.s2.q": "30 日間返品交換は度入りレンズも対象？",
+          "faq.s2.a":
+            "対象です。処方度入りレンズも 30 日間返品交換の対象です。度数が合わない場合は無料調整または交換いたします。",
+          "faq.s3.q": "フレームに保証はありますか？摩耗 / 破損は？",
+          "faq.s3.a":
+            "すべてのフレームに 365 日品質保証が付きます。通常使用範囲の不具合（ヒンジの緩み、塗装の異常剥離など）は無料で修理または交換し、過失による破損や通常摩耗はお客様負担となります。",
+          "faq.s4.q": "注文状況は確認できますか？",
+          "faq.s4.a":
+            "「マイオーダー」ページから製造・配送状況をリアルタイムで確認できます。発送時に追跡番号をお知らせします。",
+          "contact.title": "まだお困りですか？",
+          "contact.desc": "カスタマーサポートが 24 時間以内に返信します",
+          "contact.email": "メールサポート",
+          "contact.chat": "ライブチャット",
+          "contact.chatAlert": "ライブチャットは近日公開予定です。少々お待ちください。",
+          "footer.copy": "© 2026 lool — スタイルは公平。メガネは自由。",
+        },
+        ko: {
+          "meta.title": "lool · 도움말 센터 | 안경 가이드와 고객지원",
+          "hero.title": "도움말 센터",
+          "hero.sub": "안경 가이드, 주문, 사후 지원 — 한 곳에서 해결",
+          "cards.shipping.title": "$69 이상 무료 배송",
+          "cards.shipping.desc": "전 세계 · 영업일 5–9일",
+          "cards.returns.title": "30일 안심 반품",
+          "cards.returns.desc": "환불 / 교환 / 적립금",
+          "cards.warranty.title": "365일 품질 보증",
+          "cards.warranty.desc": "제조 불량 무상 교환",
+          "cards.tryon.title": "AI 가상 착용",
+          "cards.tryon.desc": "수백 가지 프레임을 한 번에",
+          "cat.presbyopia": "돋보기와 누진다초점 렌즈",
+          "cat.myopia": "근시 안경과 렌즈 선택",
+          "cat.frames": "프레임과 얼굴형",
+          "cat.process": "주문 절차와 처방",
+          "cat.shipping": "배송과 사후 지원",
+          "faq.p1.q": "몇 살부터 돋보기가 필요한가요?",
+          "faq.p1.a":
+            "보통 40세 전후로 노안 증상이 나타나며 개인차가 있습니다. 매년 종합 안 검진을 통해 안경 필요 여부를 검안사에게 확인하시길 권장합니다.",
+          "faq.p2.q": "나의 돋보기 도수는 어떻게 가늠하나요?",
+          "faq.p2.a":
+            "돋보기 도수는 전문 검안으로만 정확히 결정할 수 있어 스스로 추정하기 어렵습니다. lool은 온라인 처방 업로드와 검안 안내로 도수를 정확히 맞춥니다.",
+          "faq.p3.q": "누진다초점과 돋보기 렌즈의 차이는?",
+          "faq.p3.a":
+            "누진다초점은 원·중·근거리가 자연스럽게 이어져 다양한 거리를 봐야 할 때 유리합니다. 돋보기 렌즈는 가까운 거리(약 30–40cm)만을 위한 것입니다.",
+          "faq.p4.q": "누진다초점에 적응하는 데 얼마나 걸리나요?",
+          "faq.p4.a":
+            "보통 1–2주 정도 적응하며, 더 오래 걸리는 분도 있습니다. 처음에는 실내에서 사용해 적응 시간을 점차 늘려보세요.",
+          "faq.p5.q": "이중초점 렌즈는 무엇이며 lool에서 판매하나요?",
+          "faq.p5.a":
+            "이중초점은 위쪽이 원거리, 아래쪽이 근거리이며 가시적인 경계선이 있습니다. lool은 보다 자연스러운 누진다초점을 주로 제공하여 경계선이 보이지 않습니다.",
+          "faq.p6.q": "돋보기에 편광이나 변색을 추가할 수 있나요?",
+          "faq.p6.a":
+            "가능합니다. lool은 변색(실내외 자동 농도 조절) 및 편광 렌즈(눈부심 차단)를 맞춤 제작하며, 야외 활동이 많은 분에게 적합합니다.",
+          "faq.m1.q": "블루라이트 차단 코팅이 정말 효과 있나요?",
+          "faq.m1.a":
+            "과학적으로 검증된 블루라이트 차단 렌즈는 유해한 청색광(415–455nm) 일부를 걸러 화면을 오래 볼 때 생기는 눈의 피로와 안구건조감을 완화합니다.",
+          "faq.m2.q": "렌즈 굴절률 1.56 / 1.61 / 1.67 어떻게 골라야 하나요?",
+          "faq.m2.a":
+            "굴절률이 높을수록 렌즈가 얇아집니다. 1.56은 낮은 도수(≤ −2.00), 1.61은 중간 도수(−2.00 ~ −4.00), 1.67 이상은 높은 도수(> −4.00)에 적합합니다.",
+          "faq.m3.q": "고도근시(> −6.00)도 lool에서 맞출 수 있나요?",
+          "faq.m3.a":
+            "가능합니다. 단초점 렌즈는 −12.00까지 제작하며, 고굴절 소재(1.74)를 사용해 가장자리 두께를 합리적으로 유지하고 착용감을 보장합니다.",
+          "faq.m4.q": "난시는 따로 표시해야 하나요?",
+          "faq.m4.a":
+            "네. 주문 시 처방전의 난시 도수(cylinder)와 축(axis)을 정확히 입력하면 lool에서 해당 수치에 맞춰 렌즈를 제작합니다.",
+          "faq.f1.q": "프레임 사이즈가 나에게 맞는지 어떻게 알 수 있나요?",
+          "faq.f1.a":
+            "상품 상세 페이지에는 렌즈 폭(lens), 코걸이 폭(bridge), 다리 길이(temple)가 표시됩니다. 기존 안경과 비교하거나 AI 가상 착용 기능으로 직관적으로 확인하세요.",
+          "faq.f2.q": "둥근 얼굴 / 각진 얼굴 / 하트형 얼굴에는 어떤 프레임이 어울리나요?",
+          "faq.f2.a":
+            "둥근 얼굴은 사각/직사각으로 윤곽감을 더하고, 각진 얼굴은 둥근 형이나 보잉으로 모서리를 완화하며, 하트형 얼굴은 아래쪽이 넓은 형(캣아이·오벌)으로 이마 폭을 균형 맞춥니다.",
+          "faq.f3.q": "코가 낮거나 아시안 핏에는 무엇을 골라야 하나요?",
+          "faq.f3.a":
+            "조절식 코받침이 있는 프레임(금속)이나 아시안 핏 전용 TR90 / 아세테이트 모델을 추천합니다. 브리지가 더 높아 더 잘 맞습니다.",
+          "faq.f4.q": "티타늄, TR90, 아세테이트 중 어떤 프레임이 가장 좋나요?",
+          "faq.f4.a":
+            "티타늄은 가장 가볍고 부식에 강하며, TR90은 유연하고 충격에 강해 스포츠와 어린이용으로 좋습니다. 아세테이트는 색상과 디자인이 다양합니다. 사용 목적에 맞춰 고르시면 됩니다.",
+          "faq.o1.q": "주문 시 어떤 처방 정보가 필요한가요?",
+          "faq.o1.a":
+            "구면도수(SPH), 원주도수(CYL)와 축(AXIS), 동공간거리(PD)가 필요합니다. 돋보기일 경우 가입도수(ADD)도 함께 알려주세요.",
+          "faq.o2.q": "PD를 병원에서 측정한 적이 없는데 어떻게 재나요?",
+          "faq.o2.a":
+            "거울 앞에서 정면을 보고 자로 두 눈동자 중심 사이의 거리를 측정할 수 있습니다. lool은 무료 온라인 PD 측정 도구도 제공합니다.",
+          "faq.o3.q": "1년 지난 처방전도 사용 가능한가요?",
+          "faq.o3.a":
+            "1년 이내 처방을 권장합니다. 1년이 지나면 도수가 달라져 착용감과 시 건강에 영향을 줄 수 있으므로 재검안을 추천합니다.",
+          "faq.s1.q": "전 세계 무료 배송인가요?",
+          "faq.s1.a":
+            "주문 금액 $69 이상은 전 세계 무료 표준 배송(5–9 영업일)입니다. $69 미만은 배송비 $9.90이 발생합니다.",
+          "faq.s2.q": "30일 반품에는 맞춤 렌즈도 포함되나요?",
+          "faq.s2.a":
+            "포함됩니다. 처방 맞춤 렌즈도 30일 안심 반품 정책이 적용됩니다. 도수가 맞지 않으면 무료로 조정 또는 교환해 드립니다.",
+          "faq.s3.q": "프레임에 보증이 있나요? 마모나 파손은 어떻게 되나요?",
+          "faq.s3.a":
+            "모든 프레임은 365일 품질 보증이 적용됩니다. 사용자 과실이 아닌 결함(경첩 헐거움, 도장 비정상 박리)은 무상 수리 또는 교환하며, 과실 손상이나 일반 마모는 고객 부담입니다.",
+          "faq.s4.q": "주문 상태를 확인할 수 있나요?",
+          "faq.s4.a":
+            '"내 주문" 페이지에서 생산 및 배송 상태를 실시간으로 확인할 수 있습니다. 출고 시 운송장 번호를 함께 안내합니다.',
+          "contact.title": "추가 도움이 필요하신가요?",
+          "contact.desc": "고객지원팀이 24시간 이내에 답변드립니다",
+          "contact.email": "이메일 문의",
+          "contact.chat": "실시간 채팅",
+          "contact.chatAlert": "실시간 채팅 기능은 곧 오픈됩니다. 조금만 기다려주세요.",
+          "footer.copy": "© 2026 lool — 스타일은 공정, 안경은 자유.",
+        },
+        ar: {
+          "meta.title": "lool · مركز المساعدة | دليل النظارات والدعم",
+          "hero.title": "مركز المساعدة",
+          "hero.sub": "دليل النظارات والطلبات وخدمة ما بعد البيع — في مكان واحد",
+          "cards.shipping.title": "شحن مجاني للطلبات فوق ٦٩ دولاراً",
+          "cards.shipping.desc": "حول العالم · ٥–٩ أيام عمل",
+          "cards.returns.title": "استبدال خلال ٣٠ يوماً",
+          "cards.returns.desc": "استرداد / استبدال / رصيد",
+          "cards.warranty.title": "ضمان جودة لمدة ٣٦٥ يوماً",
+          "cards.warranty.desc": "استبدال مجاني لعيوب الصناعة",
+          "cards.tryon.title": "تجربة افتراضية بالذكاء الاصطناعي",
+          "cards.tryon.desc": "مئات الإطارات بنقرة واحدة",
+          "cat.presbyopia": "نظارات القراءة والعدسات التدريجية",
+          "cat.myopia": "نظارات قصر النظر واختيار العدسات",
+          "cat.frames": "الإطارات وشكل الوجه",
+          "cat.process": "الطلب والوصفة الطبية",
+          "cat.shipping": "الشحن وخدمة ما بعد البيع",
+          "faq.p1.q": "في أي عمر سأحتاج إلى نظارة قراءة؟",
+          "faq.p1.a":
+            "يبدأ معظم الناس بالشعور بقصور الإبصار الشيخوخي حوالي سن الأربعين، ويختلف ذلك من شخص لآخر. ننصح بفحص شامل للعين سنوياً لتأكيد الحاجة إلى نظارة قراءة من قبل أخصائي.",
+          "faq.p2.q": "كيف أقدر مقاس نظارة القراءة الخاصة بي؟",
+          "faq.p2.a":
+            "يجب تحديد مقاس القراءة عبر فحص بصري متخصص ولا يمكن تقديره ذاتياً بدقة. توفر lool رفع الوصفة الطبية والإرشاد عبر الإنترنت لضمان دقة المقاس.",
+          "faq.p3.q": "ما الفرق بين العدسات التدريجية وعدسات القراءة؟",
+          "faq.p3.a":
+            "العدسات التدريجية تنتقل بسلاسة من الرؤية البعيدة إلى القريبة، وتناسب من يحتاج للرؤية الواضحة على مسافات متعددة. أما عدسات القراءة فهي للرؤية القريبة فقط (نحو ٣٠–٤٠ سم).",
+          "faq.p4.q": "كم تستغرق فترة التأقلم مع العدسات التدريجية؟",
+          "faq.p4.a":
+            "عادةً تستغرق ١–٢ أسبوع، وقد يحتاج بعض المستخدمين وقتاً أطول. يُنصح بالبدء بارتدائها في المنزل وزيادة وقت الاستخدام تدريجياً.",
+          "faq.p5.q": "ما هي العدسات ثنائية البؤرة؟ وهل تبيعها lool؟",
+          "faq.p5.a":
+            "العدسات ثنائية البؤرة تحتوي خطاً مرئياً يفصل بين الجزء العلوي للرؤية البعيدة والسفلي للقراءة. تركز lool على العدسات التدريجية الحديثة التي تكون أكثر طبيعية وبدون خط مرئي.",
+          "faq.p6.q": "هل يمكنني إضافة استقطاب أو تلوّن تلقائي لنظارة القراءة؟",
+          "faq.p6.a":
+            "نعم. تدعم lool العدسات المتلوّنة تلقائياً (تتكيف مع الضوء داخلياً وخارجياً) والعدسات المستقطبة (مضادة للوهج) — مثالية لمن يقضون وقتاً طويلاً في الهواء الطلق.",
+          "faq.m1.q": "هل طلاء حجب الضوء الأزرق مفيد فعلاً؟",
+          "faq.m1.a":
+            "تعمل عدسات حجب الضوء الأزرق المعتمدة علمياً على ترشيح جزء من الضوء الأزرق الضار (٤١٥–٤٥٥ نانومتر)، مما يقلل من إجهاد العين وجفافها عند استخدام الشاشات لفترة طويلة.",
+          "faq.m2.q": "كيف أختار مؤشر العدسة بين ١٫٥٦ / ١٫٦١ / ١٫٦٧؟",
+          "faq.m2.a":
+            "كلما زاد المؤشر، أصبحت العدسة أرفع. ١٫٥٦ يناسب المقاسات المنخفضة (≤ −٢٫٠٠)، ١٫٦١ للمتوسطة (−٢٫٠٠ إلى −٤٫٠٠)، ١٫٦٧ فما فوق للمقاسات العالية (> −٤٫٠٠).",
+          "faq.m3.q": "هل يمكنني طلب عدسات لقصر نظر شديد (> −٦٫٠٠) من lool؟",
+          "faq.m3.a":
+            "نعم. ندعم العدسات الأحادية البؤرة حتى −١٢٫٠٠ باستخدام مواد عالية الانكسار (١٫٧٤) للحفاظ على سُمك حافة معقول وراحة في الارتداء.",
+          "faq.m4.q": "هل يجب تحديد الاستجماتيزم بشكل منفصل؟",
+          "faq.m4.a":
+            "نعم. عند الطلب يرجى إدخال درجة الاستجماتيزم (cylinder) ومحوره (axis) من وصفتك الطبية بدقة، وستصنع lool العدسات وفقاً لهذه القيم.",
+          "faq.f1.q": "كيف أعرف إن كان مقاس الإطار مناسباً لي؟",
+          "faq.f1.a":
+            "تذكر صفحة كل منتج عرض العدسة وعرض الجسر وطول الذراع. يمكنك المقارنة مع نظارتك الحالية أو تجربة الإطار افتراضياً عبر ميزة الذكاء الاصطناعي.",
+          "faq.f2.q": "ما الإطار المناسب للوجه الدائري / المربع / القلبي؟",
+          "faq.f2.a":
+            "الوجه الدائري يناسبه الإطار المربع/المستطيل لإضافة الحدّة؛ الوجه المربع تلائمه الإطارات المستديرة أو الطيارية لتلطيف الزوايا؛ والوجه القلبي يحتاج لإطار أعرض من الأسفل (كات-آي أو بيضاوي) لموازنة عرض الجبين.",
+          "faq.f3.q": "ماذا يناسب الأنف المنخفض / المقاس الآسيوي؟",
+          "faq.f3.a":
+            "ننصح بإطارات ذات حشوات أنف قابلة للتعديل (كالمعدنية)، أو بموديلاتنا TR90 / الأسيتات المصممة للمقاس الآسيوي حيث يكون الجسر أعلى وأكثر ملاءمة.",
+          "faq.f4.q": "التيتانيوم أم TR90 أم الأسيتات — أيهم أفضل؟",
+          "faq.f4.a":
+            "التيتانيوم هو الأخف وزناً ومقاوم للتآكل؛ TR90 مرن ومقاوم للكسر ومناسب للرياضة والأطفال؛ والأسيتات يقدم ألواناً وأشكالاً متنوعة. اختر حسب احتياجك.",
+          "faq.o1.q": "ما هي بيانات الوصفة المطلوبة للطلب؟",
+          "faq.o1.a":
+            "الدرجة الكروية (SPH)، الدرجة الأسطوانية للاستجماتيزم (CYL) ومحورها (AXIS)، والمسافة بين البؤبؤين (PD). إذا كنت تحتاج إلى قراءة فأضف أيضاً درجة الإضافة (ADD).",
+          "faq.o2.q": "كيف أقيس المسافة بين البؤبؤين دون زيارة عيادة؟",
+          "faq.o2.a":
+            "أمام المرآة، انظر للأمام وقِس بمسطرة المسافة بين مركزَي البؤبؤين. كذلك توفر lool أداة قياس PD مجانية عبر الإنترنت.",
+          "faq.o3.q": "هل تصلح وصفة طبية عمرها سنة؟",
+          "faq.o3.a":
+            "ننصح باستخدام وصفة لا يزيد عمرها على سنة. بعد ذلك قد تتغير الدرجة وتؤثر على راحة الارتداء — يُفضل إعادة الفحص.",
+          "faq.s1.q": "هل الشحن مجاني حول العالم؟",
+          "faq.s1.a":
+            "الطلبات بقيمة ٦٩ دولاراً فأكثر تُشحن مجاناً حول العالم (٥–٩ أيام عمل). للطلبات الأقل، تُضاف رسوم شحن ٩٫٩٠ دولار.",
+          "faq.s2.q": "هل سياسة الاستبدال خلال ٣٠ يوماً تشمل العدسات المخصصة؟",
+          "faq.s2.a":
+            "نعم — تشمل سياسة الـ ٣٠ يوماً العدسات المصنوعة وفق الوصفة الطبية. إذا لم يناسبك المقاس، نقوم بالتعديل أو الاستبدال مجاناً.",
+          "faq.s3.q": "هل يوجد ضمان للإطار؟ وماذا عن التلف أو الكسر؟",
+          "faq.s3.a":
+            "جميع الإطارات لها ضمان جودة لمدة ٣٦٥ يوماً. عيوب التصنيع غير الناتجة عن الاستخدام (مفصلات مرتخية، تقشّر طلاء غير طبيعي) تُصلَح أو تُستبدل مجاناً؛ أما الأضرار العرضية والتآكل الطبيعي فهي على عاتق العميل.",
+          "faq.s4.q": "هل يمكنني تتبع حالة طلبي؟",
+          "faq.s4.a":
+            "يمكنك متابعة حالة التصنيع والشحن مباشرةً من صفحة «طلباتي». بعد الشحن سنرسل لك رقم التتبع.",
+          "contact.title": "هل تحتاج إلى مساعدة إضافية؟",
+          "contact.desc": "يجيب فريقنا خلال ٢٤ ساعة",
+          "contact.email": "الدعم عبر البريد",
+          "contact.chat": "دردشة مباشرة",
+          "contact.chatAlert": "ستتوفر الدردشة المباشرة قريباً — ترقب ذلك.",
+          "footer.copy": "© ٢٠٢٦ lool — الأناقة عدالة، والنظارة حرية.",
+        },
+      };
+
+      // ---- Lang detection ----
+      function detectLang() {
+        try {
+          const stored = localStorage.getItem("lool.helpMock.lang");
+          if (stored && T[stored]) return stored;
+        } catch (e) {
+          /* ignore */
+        }
+        const nav = (navigator.language || "en").toLowerCase();
+        const short = nav.split("-")[0];
+        if (T[short]) return short;
+        return "en";
+      }
+
+      function applyLang(code) {
+        const dict = T[code] || T.en;
+        const meta = LANGS.find((l) => l.code === code) || LANGS[0];
+
+        document.documentElement.lang = code;
+        document.documentElement.dir = meta.dir;
+
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key] != null) el.textContent = dict[key];
+        });
+
+        document.title = dict["meta.title"] || document.title;
+        document.getElementById("currentFlag").textContent = meta.flag;
+        document.getElementById("currentLabel").textContent = meta.label;
+
+        document.querySelectorAll(".lang-item").forEach((item) => {
+          item.classList.toggle("active", item.dataset.code === code);
+        });
+
+        try {
+          localStorage.setItem("lool.helpMock.lang", code);
+        } catch (e) {
+          /* ignore */
+        }
+      }
+
+      function buildLangMenu() {
+        const menu = document.getElementById("langMenu");
+        menu.innerHTML = LANGS.map(
+          (l) =>
+            '<div class="lang-item" role="option" data-code="' +
+            l.code +
+            '">' +
+            '<span class="flag">' +
+            l.flag +
+            "</span>" +
+            "<span>" +
+            l.name +
+            "</span>" +
+            "</div>",
+        ).join("");
+        menu.querySelectorAll(".lang-item").forEach((item) => {
+          item.addEventListener("click", () => {
+            applyLang(item.dataset.code);
+            menu.classList.remove("open");
+            document.getElementById("langToggle").setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      function toggleCategory(header) {
+        const content = header.nextElementSibling;
+        content.classList.toggle("open");
+        const icon = header.querySelector("i");
+        icon.style.transform = content.classList.contains("open")
+          ? "rotate(180deg)"
+          : "rotate(0deg)";
+      }
+
+      function toggleAnswer(item) {
+        item.classList.toggle("active");
+      }
+
+      function onChatClick() {
+        const code = document.documentElement.lang || "en";
+        const dict = T[code] || T.en;
+        alert(dict["contact.chatAlert"]);
+      }
+
+      // ---- Boot ----
+      document.addEventListener("DOMContentLoaded", () => {
+        buildLangMenu();
+        applyLang(detectLang());
+
+        const toggle = document.getElementById("langToggle");
+        const menu = document.getElementById("langMenu");
+        toggle.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const open = !menu.classList.contains("open");
+          menu.classList.toggle("open", open);
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        document.addEventListener("click", (e) => {
+          if (!menu.contains(e.target) && e.target !== toggle) {
+            menu.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

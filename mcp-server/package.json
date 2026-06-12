@@ -1,0 +1,20 @@
+{
+  "name": "lool-work-admin-mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing lool.work admin API as AI-callable tools.",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "lool-work-admin-mcp": "./server.mjs",
+    "lool-work-readonly-mcp": "./readonly.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
